@@ -6,11 +6,11 @@ edition = "2021"
 [dependencies]
 anyhow = "1.0.100"
 bytes = "1.11.0"
-chrono = { version = "0.4.42", features = ["serde"] }
+chrono = { version = "0.4.43", features = ["serde"] }
 clap = { version = "4.5.54", features = ["derive"] }
 config = "0.15.19"
 fancy = "0.3.1"
-flate2 = "1.1.5"
+flate2 = "1.1.8"
 git2 = "0.20.3"
 html2md = "0.2.15"
 indicatif = "0.18.3"
