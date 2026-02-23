@@ -35,7 +35,7 @@ jobs:
         run: cargo install cross --git https://github.com/cross-rs/cross
 
       - name: Check GoReleaser Config
-        uses: goreleaser/goreleaser-action@v6
+        uses: goreleaser/goreleaser-action@v7
         with:
           distribution: goreleaser
           version: latest
@@ -59,7 +59,7 @@ jobs:
         run: cargo install cross --git https://github.com/cross-rs/cross
 
       - name: Run GoReleaser
-        uses: goreleaser/goreleaser-action@v6
+        uses: goreleaser/goreleaser-action@v7
         with:
           distribution: goreleaser
           version: latest
